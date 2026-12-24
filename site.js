@@ -1,5 +1,5 @@
 // Paste the new resume link here to enable the button on every page.
-const resumeURL = "";
+const resumeURL = "https://drive.google.com/file/d/1r6h-AT0qsThyc3mUCASnfAiDvf1jHX4j/view?usp=sharing";
 const resume = document.querySelector('.resume');
 if(resumeURL.trim()) resume.href = resumeURL;
 else resume.setAttribute('aria-disabled','true');
